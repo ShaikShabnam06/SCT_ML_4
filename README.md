@@ -35,6 +35,6 @@ Build a gesture-based control interface using Streamlit or Flask.
 
 ---
 
-## Author
+## 👤 Author
 Shaik Shabnam
 Internship at SkillCraft Technology
